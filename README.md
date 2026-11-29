@@ -4,7 +4,7 @@ I'm a CS student at IIIT Ranchi (graduating 2027) who likes building things end 
 
 I've done two SWE internships so far. At **Coderoofs** I shipped 3 full-stack MERN apps and spent a good amount of time making slow things fast: indexing MongoDB cut query latency by about 35%, and adding pagination saved roughly 2 seconds on one API. At **Draviya**, a FinTech startup, I worked on the ledger and settlement logic for a creator-token exchange, plus the KYC flow for the MVP.
 
-Right now I'm looking for SDE internships, remote roles, and freelance work.
+Right now I'm looking for SDE internships, full time roles,  remote roles, and freelance work.
 
 ---
 
