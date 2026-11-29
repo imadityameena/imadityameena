@@ -1,65 +1,43 @@
 # Hey, I'm Aditya 👋
 
-**Full-Stack Dev · MERN + TypeScript · Building real products**
+I'm a CS student at IIIT Ranchi (graduating 2027) who likes building things end to end, from the database to the button you click. Most of my work is in MERN, TypeScript, and Next.js, and lately I've been building a lot with AI APIs.
 
-![Open to work](https://img.shields.io/badge/Status-Open%20to%20remote%20%26%20freelance-brightgreen)
-![Stack](https://img.shields.io/badge/Stack-React%20%C2%B7%20Node%20%C2%B7%20MongoDB-blue)
-![TypeScript](https://img.shields.io/badge/Also-TypeScript-yellow)
-![Location](https://img.shields.io/badge/India-IST%20(UTC%2B5%3A30)-lightgrey)
+I've done two SWE internships so far. At **Coderoofs** I shipped 3 full-stack MERN apps and spent a good amount of time making slow things fast: indexing MongoDB cut query latency by about 35%, and adding pagination saved roughly 2 seconds on one API. At **Draviya**, a FinTech startup, I worked on the ledger and settlement logic for a creator-token exchange, plus the KYC flow for the MVP.
 
-
-
-Full-stack developer, 6 months of hands-on experience. I've built AI-powered SaaS tools, a hospital management system, a real-time chat app, and a food delivery platform. I focus on shipping things that work end-to-end, not just demos. Currently looking for remote roles and freelance projects.
+Right now I'm looking for SDE internships, remote roles, and freelance work.
 
 ---
 
-## 🛠 Stack
+## Things I've built
 
-| Frontend | Backend | Database | AI | Tools |
-|----------|---------|----------|-----|-------|
-| React · Next.js · TypeScript · JavaScript · HTML/CSS | Node.js · Express · REST APIs | MongoDB · PostgreSQL | Google Gemini · LLM APIs | Git · Postman · VS Code |
+**[SupportAI](https://github.com/imadityameena/SupportAI)** ([live](https://support-ai-self.vercel.app/))
+A support chatbot any business can drop onto their website with one script tag. They add their FAQs, and the bot answers only from those, so it doesn't make up refund policies. The fun part was making the widget work on any site without breaking it (Shadow DOM saved me), and handling Gemini going down under load without the user seeing a crash.
+*Next.js, TypeScript, MongoDB, Gemini*
 
----
+**[Prescripto](https://github.com/imadityameena/Prescripto_Hospital_app)** ([live](https://prescripto-hospital-app.vercel.app/))
+A doctor appointment app with separate sides for patients, doctors, and an admin. My favourite bug from this one: two people could book the same slot at the same moment. I fixed it with a single atomic MongoDB update. I also made sure payments are checked with Stripe on the server, because trusting the browser's "payment successful" turned out to be a bad idea. There's a read-only demo login if you want to poke around the admin panel.
+*React, Node.js, Express, MongoDB, Stripe*
 
-## 🚀 Projects
+**[QuickChat](https://github.com/imadityameena/QuickChat-A-chatting-app)** ([live](https://quick-chat-azure.vercel.app/login))
+A real-time chat app. I built it to properly understand how live messaging and stateful backends work.
 
-### 🤖 SupportAI
-Multi-tenant AI customer-support platform — businesses configure their own FAQs and policies, then deploy a knowledge-grounded chatbot on any website with a single script tag. Built with tenant isolation, protected auth, and retry-safe AI calls.
-`Next.js` `TypeScript` `MongoDB` `Gemini`
-→ [View repo](https://github.com/imadityameena/SupportAI) · [Live demo](https://support-ai-self.vercel.app/)
+**[ChefAI](https://github.com/imadityameena/ChefAI)** ([live](https://chef-ai-xqr8.vercel.app/))
+Tell it what's in your fridge and it gives you a recipe. A small project, but a fun way to get comfortable with LLM APIs.
 
-### 🍳 ChefAI
-AI-powered recipe generator. Describe what's in your fridge, get a full recipe back. Built to explore LLM API integration with a clean React frontend.
-`JavaScript` `React` `AI/LLM`
-→ [View repo](https://github.com/imadityameena/ChefAI) · [Live demo](https://chef-ai-xqr8.vercel.app/)
-
-### 🏥 Prescripto — Hospital App
-Full-stack hospital management system with patient registration, doctor scheduling, and appointment booking. One of my most complete builds.
-`JavaScript` `Node.js` `MongoDB`
-→ [View repo](https://github.com/imadityameena/Prescripto_Hospital_app) · [Live demo](https://prescripto-hospital-app.vercel.app/)
-
-### 💬 QuickChat
-Real-time full-stack chat app. Users, rooms, live messages — the full thing. Built to understand WebSockets and stateful backend architecture.
-`JavaScript` `Node.js` `MongoDB`
-→ [View repo](https://github.com/imadityameena/QuickChat-A-chatting-app) · [Live demo](https://quick-chat-azure.vercel.app/login)
-
-
-### 📚 edulaunch-portfolio
-Portfolio site for an edtech brand — TypeScript, clean UI, built to convert. My first serious TypeScript project.
-`TypeScript` `React`
-→ [View repo](https://github.com/imadityameena/edulaunch-portfolio) · [Live demo](https://portfolio2-sigma-ruby.vercel.app/)
+**[EduLaunch](https://github.com/imadityameena/edulaunch-portfolio)** ([live](https://portfolio2-sigma-ruby.vercel.app/))
+A site for an edtech brand, and my first real TypeScript project.
 
 ---
 
+## What I work with
 
+TypeScript, JavaScript, React, Next.js, Node.js, Express, MongoDB, PostgreSQL, Tailwind, Docker, AWS, and Gemini/OpenAI APIs. I write C++ for DSA.
 
-## 📬 Work with me
+## Outside of projects
 
-Got a project that needs a dev who ships? Let's talk.
-
-- 📧 adityameena2233@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/aditya-meena-4a0217329)
+I do competitive programming when I can. I've solved 550+ problems, peaked at **1829 on [LeetCode](https://leetcode.com/u/imadityameena/)**, and I'm **3★ on [CodeChef](https://www.codechef.com/users/huppyyyyy)**. My best contest finish was 477th out of 19K+.
 
 ---
 
-*open to full-time remote · freelance builds · long-term collabs · or just say hi*
+If you're working on something interesting or just want to chat, reach out:
+📧 adityameena2233@gmail.com · [LinkedIn](https://linkedin.com/in/aditya-meena-4a0217329) · [Portfolio](https://www.adityameena.online/)
