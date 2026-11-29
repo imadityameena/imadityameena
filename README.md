@@ -43,10 +43,6 @@ Real-time full-stack chat app. Users, rooms, live messages — the full thing. B
 `JavaScript` `Node.js` `MongoDB`
 → [View repo](https://github.com/imadityameena/QuickChat-A-chatting-app) · [Live demo](https://quick-chat-azure.vercel.app/login)
 
-### 🔐 veerifyAI
-AI-powered document verification tool built in TypeScript. Experimenting with how AI can handle trust and identity workflows.
-`TypeScript` `AI/LLM`
-→ [View repo](https://github.com/imadityameena/veerifyAI)
 
 ### 📚 edulaunch-portfolio
 Portfolio site for an edtech brand — TypeScript, clean UI, built to convert. My first serious TypeScript project.
